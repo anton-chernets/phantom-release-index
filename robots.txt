@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anton-chernets.github.io/phantom-release-index/sitemap.xml
